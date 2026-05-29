@@ -1,0 +1,40 @@
+{
+  "skill_name": "poe2-companion",
+  "evals": [
+    {
+      "id": 1,
+      "name": "查物价-Divine",
+      "prompt": "神圣石现在多少c了",
+      "expected_output": "调用 search_currency 返回 Divine Orb 的混沌石价格和走势",
+      "assertions": ["返回了价格数据", "包含变化趋势", "中英对照显示"]
+    },
+    {
+      "id": 2,
+      "name": "查技能-闪电箭",
+      "prompt": "Lightning Arrow 技能数据怎么样，能连哪些辅助宝石",
+      "expected_output": "调用 search_skills + get_support_options 返回技能详情和推荐辅助",
+      "assertions": ["返回了技能信息", "返回了推荐的辅助宝石列表", "包含中英对照"]
+    },
+    {
+      "id": 3,
+      "name": "查暗金-戒指",
+      "prompt": "帮我查一下暗金戒指有哪些",
+      "expected_output": "调用 get_uniques_by_slot 列出戒指部位暗金",
+      "assertions": ["返回了暗金戒指列表", "包含部位信息", "包含词缀说明"]
+    },
+    {
+      "id": 4,
+      "name": "查天赋-Deadeye",
+      "prompt": "Deadeye 升华有哪些天赋节点",
+      "expected_output": "调用 get_ascendancy_nodes 列出 Deadeye 全部升华节点",
+      "assertions": ["返回了Deadeye升华节点", "包含节点效果说明"]
+    },
+    {
+      "id": 5,
+      "name": "做攻略页面",
+      "prompt": "帮我整理这个攻略做成页面 https://maxroll.gg/poe2/build-guides/grenade-mercenary-leveling-guide",
+      "expected_output": "爬取攻略内容 → 结构化JSON → 生成汉化HTML页面",
+      "assertions": ["生成了HTML文件", "包含中英对照", "包含了技能/天赋/装备信息"]
+    }
+  ]
+}

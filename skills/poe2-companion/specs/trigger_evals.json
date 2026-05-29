@@ -1,0 +1,22 @@
+[
+  {"query": "神圣石现在多少c", "should_trigger": true},
+  {"query": "查一下Divine的价格走势", "should_trigger": true},
+  {"query": "Lightning Arrow技能怎么样", "should_trigger": true},
+  {"query": "帮我查查暗金戒指有哪些", "should_trigger": true},
+  {"query": "Deadeye升华节点看看", "should_trigger": true},
+  {"query": "把这篇攻略整理成页面 https://maxroll.gg/poe2/build-guides/titan-guide", "should_trigger": true},
+  {"query": "我想搞个过滤器，屏蔽低级装备", "should_trigger": true},
+  {"query": "Siege Cascade Tactician这个BD怎么样", "should_trigger": true},
+  {"query": "爆炸手雷的辅助宝石推荐", "should_trigger": true},
+  {"query": "帮我查下天赋节点 Zealot's Oath", "should_trigger": true},
+  {"query": "发一条新闻", "should_trigger": false},
+  {"query": "今天天气怎么样", "should_trigger": false},
+  {"query": "帮我写一封邮件", "should_trigger": false},
+  {"query": "这个代码有什么问题", "should_trigger": false},
+  {"query": "帮我做个PPT", "should_trigger": false},
+  {"query": "Word文档模板哪里有", "should_trigger": false},
+  {"query": "查一下Excel数据", "should_trigger": false},
+  {"query": "帮我翻译这段话", "should_trigger": false},
+  {"query": "visio画个架构图", "should_trigger": false},
+  {"query": "今天日报写了没", "should_trigger": false}
+]
